@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The K-Beauty Insider · Curated Picks</title>
+<meta name="description" content="Every K-beauty product we feature on Instagram, in one place — Olive Young & MUSINSA curator links, the price we checked, and the date we checked it.">
+<meta property="og:title" content="The K-Beauty Insider · Curated Picks">
+<meta property="og:description" content="Every K-beauty product we feature, with the Olive Young link and the price we checked.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/p01.jpg">
+<link rel="icon" href="assets/p01.jpg">
+<meta name="theme-color" content="#FBF7F2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14110F;
+    --ink-2:#4E453D;
+    --sub:#8C8177;
+    --line:#EDE3D8;
+    --bg:#FBF7F2;
+    --card:#FFFFFF;
+    --point:#B23A48;
+    --point-deep:#95293A;
+    --gold:#B08A5B;
+    --cream:#F4EADD;
+    --shadow:0 8px 24px rgba(50,35,20,.06), 0 1px 3px rgba(50,35,20,.05);
+    --radius:18px;
+    --hh:58px;
+    --ah:36px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Noto Sans JP","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:16px;line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    letter-spacing:-0.005em;
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:560px;margin:0 auto;padding:0 18px}
+  .serif{font-family:"Playfair Display",Georgia,serif}
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:40;height:var(--hh);
+    background:rgba(251,247,242,.9);
+    backdrop-filter:saturate(180%) blur(14px);
+    -webkit-backdrop-filter:saturate(180%) blur(14px);
+    border-bottom:1px solid rgba(237,227,216,.9);
+  }
+  .hbar{display:flex;align-items:center;gap:10px;height:var(--hh)}
+  .mark{
+    width:32px;height:32px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(150deg,#B23A48,#7C2231);
+    display:grid;place-items:center;
+    box-shadow:0 4px 10px rgba(124,34,49,.25);
+  }
+  .mark svg{width:18px;height:18px;display:block}
+  .brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+  .brand b{font-size:12.5px;letter-spacing:.13em;font-weight:800;white-space:nowrap}
+  .brand span{font-size:10.5px;color:var(--sub);letter-spacing:.01em;font-weight:500;white-space:nowrap}
+  .lang{margin-left:auto;display:flex;align-items:center;gap:2px;border:1px solid var(--line);
+    background:#fff;border-radius:999px;padding:2px;flex:0 0 auto}
+  .lang button{
+    border:0;background:transparent;font:inherit;font-size:11px;font-weight:700;
+    letter-spacing:.04em;color:var(--sub);padding:5px 9px;border-radius:999px;cursor:pointer;
+  }
+  .lang button.on{background:var(--ink);color:#fff}
+
+  /* disclosure bar */
+  .adbar{
+    position:sticky;top:var(--hh);z-index:35;height:var(--ah);
+    background:var(--cream);border-bottom:1px solid #E7DACA;
+    display:flex;align-items:center;
+  }
+  .adbar .wrap{display:flex;align-items:center;gap:8px;height:var(--ah)}
+  .adtag{
+    flex:0 0 auto;background:var(--ink);color:#fff;font-size:9.5px;font-weight:800;
+    letter-spacing:.1em;padding:3px 6px;border-radius:4px;
+  }
+  .adbar p{
+    margin:0;font-size:11px;line-height:1.3;color:#6E6153;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+
+  /* hero */
+  .hero{padding:26px 0 16px}
+  .kicker{font-size:10.5px;font-weight:800;color:var(--point);letter-spacing:.16em;text-transform:uppercase}
+  .hero h1{
+    margin:9px 0 10px;font-family:"Playfair Display",Georgia,serif;
+    font-size:30px;line-height:1.22;font-weight:700;letter-spacing:-0.015em;
+  }
+  .hero h1 em{font-style:italic;color:var(--point)}
+  html[lang="ja"] .hero h1{font-family:"Noto Serif JP","Playfair Display",serif;letter-spacing:0;line-height:1.34}
+  html[lang="ja"] .hero h1 em{font-style:normal}
+  .hero p{margin:0;color:var(--ink-2);font-size:13.5px;line-height:1.62}
+  .count{
+    display:inline-flex;align-items:center;gap:7px;margin-top:14px;
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    font-size:11.5px;font-weight:700;padding:7px 12px;border-radius:999px;
+  }
+  .count i{width:6px;height:6px;border-radius:50%;background:var(--point);display:block}
+
+  /* full disclosure */
+  .disc{
+    margin:18px 0 0;padding:13px 14px;border-radius:14px;
+    background:var(--cream);border:1px solid #EADCCB;
+  }
+  .disc h2{
+    margin:0 0 6px;font-size:10px;font-weight:800;letter-spacing:.14em;
+    text-transform:uppercase;color:#8A6B4E;
+  }
+  .disc p{margin:0;font-size:11.5px;line-height:1.62;color:#6E6153}
+  .disc p + p{margin-top:5px;color:#9A8A79;font-size:10.5px}
+
+  /* search */
+  .search{position:sticky;top:calc(var(--hh) + var(--ah));z-index:20;
+    padding:12px 0 10px;background:linear-gradient(180deg,var(--bg) 72%,rgba(251,247,242,0))}
+  .field{
+    display:flex;align-items:center;gap:10px;
+    background:var(--card);border:1.5px solid var(--line);
+    border-radius:999px;padding:0 8px 0 16px;height:50px;
+    box-shadow:0 4px 14px rgba(50,35,20,.04);
+    transition:border-color .18s ease, box-shadow .18s ease;
+  }
+  .field:focus-within{border-color:var(--point);box-shadow:0 6px 18px rgba(178,58,72,.12)}
+  .field svg{width:18px;height:18px;flex:0 0 auto;color:var(--sub)}
+  .field input{
+    flex:1;min-width:0;border:0;outline:0;background:transparent;
+    font:inherit;font-size:15px;font-weight:500;color:var(--ink);height:100%;padding:0;
+  }
+  .field input::placeholder{color:#B7ACA0;font-weight:500;font-size:14px}
+  .field input::-webkit-search-cancel-button,
+  .field input::-webkit-search-decoration{-webkit-appearance:none;appearance:none}
+  .clear{display:none;flex:0 0 auto;width:32px;height:32px;border:0;border-radius:50%;
+    background:#F1E7DA;color:#8C8177;font-size:14px;font-weight:700;line-height:1;cursor:pointer}
+  .clear.on{display:block}
+  .clear:active{transform:scale(.94)}
+
+  /* list */
+  .list{padding:6px 0 10px;display:flex;flex-direction:column;gap:14px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;animation:rise .34s ease both;
+  }
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .cbody{display:flex;gap:13px;padding:15px 15px 12px}
+  .thumb{
+    position:relative;flex:0 0 auto;width:94px;height:94px;border-radius:14px;
+    background:#F6F1E9;overflow:hidden;border:1px solid #F0E7DA;
+  }
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb .ph{position:absolute;inset:0;display:none;place-items:center;font-size:24px;
+    background:repeating-linear-gradient(45deg,#F6F1E9,#F6F1E9 8px,#F1EADF 8px,#F1EADF 16px)}
+  .thumb.broken img{display:none}
+  .thumb.broken .ph{display:grid}
+  .meta{min-width:0;flex:1;display:flex;flex-direction:column}
+  .tags{display:flex;align-items:center;gap:6px;margin-bottom:6px;flex-wrap:wrap}
+  .no{
+    display:inline-flex;align-items:center;height:19px;padding:0 7px;border-radius:5px;
+    background:var(--ink);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.06em;
+  }
+  .plat{
+    font-size:9.5px;font-weight:800;letter-spacing:.1em;color:var(--gold);
+    border:1px solid #E4D3BC;background:#FBF5EC;padding:3px 6px;border-radius:5px;
+  }
+  .pbrand{font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--point);margin:0 0 3px}
+  .pname{
+    margin:0;font-size:14.5px;font-weight:700;line-height:1.4;letter-spacing:-0.01em;
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .palt{
+    margin:5px 0 0;font-size:11px;color:#A99E92;line-height:1.4;
+    display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .pshort{
+    margin:7px 0 0;font-size:12px;color:var(--sub);line-height:1.5;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .prow{display:flex;align-items:baseline;gap:7px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+  .price{font-size:17px;font-weight:800;letter-spacing:-0.02em}
+  .pnote{font-size:10.5px;color:var(--sub);font-weight:600}
+  .badge{font-size:9.5px;font-weight:800;padding:3px 6px;border-radius:5px;letter-spacing:.02em}
+  .badge.b1{background:#FBECEE;color:var(--point-deep)}
+  .badge.b2{background:#EFF3EC;color:#3F6B4C}
+  .badge.b3{background:#F4F0E9;color:#8C8177}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:7px;
+    margin:2px 15px 15px;height:47px;border-radius:13px;
+    background:var(--point);color:#fff;font-size:14px;font-weight:800;letter-spacing:.01em;
+    box-shadow:0 6px 16px rgba(178,58,72,.22);
+    transition:transform .14s ease, background .14s ease;
+  }
+  .cta:hover{background:var(--point-deep)}
+  .cta:active{transform:scale(.985)}
+  .cta svg{width:15px;height:15px}
+  .meta-line{display:flex;align-items:center;gap:6px;margin:0 15px 13px;font-size:10.5px;color:#A99E92}
+
+  /* empty */
+  .empty{display:none;text-align:center;padding:48px 10px 36px;color:var(--sub)}
+  .empty.on{display:block}
+  .empty .ico{font-size:30px;margin-bottom:10px}
+  .empty b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:5px}
+  .empty span{font-size:12.5px;line-height:1.6}
+
+  /* footer */
+  footer{padding:24px 0 36px;border-top:1px solid var(--line);margin-top:16px}
+  .sns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .sns a{
+    display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;color:var(--ink-2);
+  }
+  .sns a svg{width:13px;height:13px}
+  .disclaimer{font-size:10.5px;line-height:1.75;color:#A0937F;margin:0 0 10px;letter-spacing:-0.005em}
+  .disclaimer b{color:#7E7160;font-weight:700}
+  .fnote{font-size:10.5px;color:#B4A899;margin:0}
+  .top{display:flex;justify-content:center;margin-top:18px}
+  .top button{border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    font:inherit;font-size:11.5px;font-weight:700;padding:9px 14px;border-radius:999px;cursor:pointer}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  @media (prefers-reduced-motion:reduce){.card{animation:none}}
+  @media (max-width:360px){
+    .hero h1{font-size:26px}
+    .thumb{width:84px;height:84px}
+    .cta{font-size:13px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#FBF7F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3.2c2.6 2.6 4.4 5 4.4 7.6a4.4 4.4 0 0 1-8.8 0c0-2.6 1.8-5 4.4-7.6z"/><path d="M9.4 11.4c0 1.4 1.2 2.6 2.6 2.6"/>
+      </svg>
+    </div>
+    <div class="brand">
+      <b>THE K-BEAUTY INSIDER</b>
+      <span data-i18n="sub">Curated picks · link in bio</span>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" class="on">EN</button>
+      <button type="button" data-lang="ja">日本語</button>
+    </div>
+  </div>
+</header>
+
+<div class="adbar">
+  <div class="wrap">
+    <span class="adtag">AD</span>
+    <p data-i18n="adShort">Affiliate links · we may earn a commission (Olive Young / MUSINSA curator).</p>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker" data-i18n="kicker">Curated links</div>
+    <h1 id="heroTitle"></h1>
+    <p data-i18n="intro">Every product we feature on Instagram lives here — the Olive Young link, the price we checked, and the date we checked it.</p>
+    <div class="count"><i></i><span id="countText">—</span></div>
+  </section>
+
+  <div class="disc">
+    <h2 data-i18n="discTitle">Affiliate disclosure</h2>
+    <p id="discMain"></p>
+    <p id="discKor"></p>
+  </div>
+
+  <div class="search">
+    <div class="field">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>
+      </svg>
+      <label class="sr" for="q" data-i18n="searchLabel">Search products</label>
+      <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search">
+      <button class="clear" id="clear" type="button" aria-label="clear">✕</button>
+    </div>
+  </div>
+
+  <section class="list" id="list" aria-live="polite"></section>
+
+  <div class="empty" id="empty">
+    <div class="ico">🔍</div>
+    <b data-i18n="emptyTitle">No match yet</b>
+    <span data-i18n="emptyBody">Try the number (01, 02 …) or part of the product name.</span>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="sns">
+      <a href="https://www.instagram.com/thekbeautyinsider" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+        @thekbeautyinsider
+      </a>
+      <a href="https://www.instagram.com/thekbeautyinsider_jp" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+        @thekbeautyinsider_jp
+      </a>
+    </div>
+    <p class="disclaimer" id="footDisc"></p>
+    <p class="fnote" data-i18n="footNote">Prices are the Korean retail price (KRW) we checked on the date shown; USD/JPY figures are an approximate conversion and may change with the exchange rate and the seller.</p>
+    <div class="top"><button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" data-i18n="toTop">Back to top ↑</button></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var I18N = {
+    en: {
+      sub: 'Curated picks · link in bio',
+      adShort: 'Affiliate links · we may earn a commission (Olive Young / MUSINSA curator).',
+      kicker: 'Curated links',
+      title: 'Every pick we post, <em>in one place.</em>',
+      intro: 'Every product we feature on Instagram lives here — the Olive Young link, the price we checked, and the date we checked it.',
+      discTitle: 'Affiliate disclosure',
+      discMain: 'This page is part of the Olive Young Shopping Curator and MUSINSA Curator programs. We may receive a commission when you buy through these links — it does not change the price you pay.',
+      discKor: '본 페이지는 올리브영 쇼핑 큐레이터 및 무신사 큐레이터 활동의 일환으로, 링크를 통해 구매가 발생할 경우 일정액의 수수료를 제공받습니다.',
+      searchLabel: 'Search products',
+      searchPh: 'Number (01) or product name',
+      emptyTitle: 'No match yet',
+      emptyBody: 'Try the number (01, 02 …) or part of the product name.',
+      footDisc: '<b>Disclosure</b> — This page is part of the Olive Young Shopping Curator and MUSINSA Curator programs. We may receive a commission when you purchase through these links. It does not change the price you pay.',
+      footNote: 'Prices are the Korean retail price (KRW) we checked on the date shown; USD/JPY figures are an approximate conversion and may change with the exchange rate and the seller.',
+      toTop: 'Back to top ↑',
+      cta: 'Shop at Olive Young',
+      ctaM: 'Shop at MUSINSA',
+      count: function (n) { return n + (n === 1 ? ' product' : ' products'); },
+      results: function (h, t) { return h + ' of ' + t; },
+      checked: 'Checked'
+    },
+    ja: {
+      sub: 'キュレーターの商品リンク',
+      adShort: 'アフィリエイトリンク · Olive Young / MUSINSA キュレーター（手数料あり）',
+      kicker: 'Curated links',
+      title: '投稿した韓国コスメを、<em>ここにまとめました。</em>',
+      intro: 'Instagram で紹介した商品のリンクをまとめています。Olive Young のリンク、確認した価格、確認した日付つき。',
+      discTitle: 'アフィリエイト表記',
+      discMain: '本ページは Olive Young ショッピングキュレーターおよび MUSINSA キュレーター活動の一環であり、リンク経由での購入により一定の手数料を受け取る場合があります。商品価格は変わりません。',
+      discKor: '본 페이지는 올리브영 쇼핑 큐레이터 및 무신사 큐레이터 활동의 일환으로, 링크를 통해 구매가 발생할 경우 일정액의 수수료를 제공받습니다.',
+      searchLabel: '商品を検索',
+      searchPh: '番号（01）または商品名',
+      emptyTitle: '該当する商品がありません',
+      emptyBody: '番号（01、02 …）か商品名の一部で検索してください。',
+      footDisc: '<b>表記</b> — 本ページは Olive Young ショッピングキュレーターおよび MUSINSA キュレーター活動の一環であり、リンク経由の購入により一定の手数料を受け取る場合があります。商品価格は変わりません。',
+      footNote: '価格は表示日時点に確認した韓国小売価格（ウォン）です。米ドル・円の金額は概算換算であり、為替と販売店の状況により変わります。',
+      toTop: 'ページ上部へ ↑',
+      cta: 'Olive Young で見る',
+      ctaM: 'MUSINSA で見る',
+      count: function (n) { return '全 ' + n + ' 商品'; },
+      results: function (h, t) { return h + ' / ' + t + ' 件'; },
+      checked: '確認日'
+    }
+  };
+
+  var listEl = document.getElementById('list');
+  var emptyEl = document.getElementById('empty');
+  var countEl = document.getElementById('countText');
+  var input = document.getElementById('q');
+  var clearBtn = document.getElementById('clear');
+  var state = { all: [], lang: 'en', data: null };
+
+  function t(k) { return I18N[state.lang][k]; }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function norm(s) {
+    return String(s == null ? '' : s).toLowerCase().replace(/[\s\-_+<>·]/g, '');
+  }
+  function pick(p, base) {
+    var v = p[base + '_' + state.lang];
+    if (!v) v = p[base + '_en'] || p[base + '_ja'] || '';
+    return v;
+  }
+  function pickAlt(p, base) {
+    var other = state.lang === 'en' ? 'ja' : 'en';
+    return p[base + '_' + other] || '';
+  }
+  function badgeClass(b) {
+    if (/1\+1|set|セット/i.test(b)) return 'b1';
+    if (/award|ranking|受賞|ランキング|SPF/i.test(b)) return 'b2';
+    return 'b3';
+  }
+
+  function cardHtml(p) {
+    var badges = (p.badges || []).map(function (b) {
+      return '<span class="badge ' + badgeClass(b) + '">' + esc(b) + '</span>';
+    }).join('');
+    var plat = (p.platform || '').toUpperCase();
+    var ctaLabel = plat.indexOf('MUSINSA') !== -1 ? t('ctaM') : t('cta');
+    var dateLine = p.checked ? (t('checked') + ' · ' + p.checked) : '';
+    return '' +
+      '<article class="card" data-key="' + esc(p.no) + '">' +
+        '<div class="cbody">' +
+          '<div class="thumb">' +
+            '<img src="' + esc(p.image) + '" alt="' + esc(pick(p, 'name')) + '" width="94" height="94" loading="lazy" decoding="async">' +
+            '<div class="ph">💄</div>' +
+          '</div>' +
+          '<div class="meta">' +
+            '<div class="tags"><span class="no">No.' + esc(p.no) + '</span>' +
+              (plat ? '<span class="plat">' + esc(plat) + '</span>' : '') + '</div>' +
+            (p.brand ? '<p class="pbrand">' + esc(p.brand) + '</p>' : '') +
+            '<h2 class="pname">' + esc(pick(p, 'name')) + '</h2>' +
+            (pickAlt(p, 'name') ? '<p class="palt">' + esc(pickAlt(p, 'name')) + '</p>' : '') +
+            (pick(p, 'short') ? '<p class="pshort">' + esc(pick(p, 'short')) + '</p>' : '') +
+            '<div class="prow">' +
+              '<span class="price">' + esc(p.priceLabel || '') + '</span>' +
+              (p.priceNote ? '<span class="pnote">' + esc(p.priceNote) + '</span>' : '') +
+              badges +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        (dateLine ? '<div class="meta-line">' + esc(dateLine) + '</div>' : '') +
+        '<a class="cta" href="' + esc(p.link) + '" target="_blank" rel="noopener sponsored" aria-label="' + esc(ctaLabel + ' — ' + pick(p, 'name')) + '">' +
+          esc(ctaLabel) +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>' +
+        '</a>' +
+      '</article>';
+  }
+
+  function bindImages() {
+    listEl.querySelectorAll('.thumb img').forEach(function (img) {
+      img.addEventListener('error', function () { img.parentNode.classList.add('broken'); });
+      img.addEventListener('load', function () { if (img.naturalWidth === 0) img.parentNode.classList.add('broken'); });
+    });
+  }
+
+  function paint(items) {
+    listEl.innerHTML = items.map(cardHtml).join('');
+    bindImages();
+    emptyEl.classList[items.length ? 'remove' : 'add']('on');
+  }
+
+  function filter() {
+    var q = norm(input.value);
+    var hits = state.all.filter(function (p) {
+      if (!q) return true;
+      var hay = [p.no, p.brand, p.name_en, p.name_ja, p.short_en, p.short_ja, p.priceLabel, p.platform]
+        .concat(p.tags || []).concat(p.badges || []).join(' ');
+      return norm(hay).indexOf(q) !== -1;
+    });
+    paint(hits);
+    clearBtn.classList[q ? 'add' : 'remove']('on');
+    countEl.textContent = q ? t('results')(hits.length, state.all.length) : t('count')(state.all.length);
+  }
+
+  function applyText() {
+    document.documentElement.lang = state.lang === 'ja' ? 'ja' : 'en';
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var k = el.getAttribute('data-i18n');
+      if (I18N[state.lang][k]) el.textContent = I18N[state.lang][k];
+    });
+    document.getElementById('heroTitle').innerHTML = t('title');
+    document.getElementById('discMain').textContent = t('discMain');
+    document.getElementById('discKor').textContent = t('discKor');
+    document.getElementById('footDisc').innerHTML = t('footDisc');
+    input.placeholder = t('searchPh');
+    document.querySelectorAll('.lang button').forEach(function (b) {
+      b.classList[b.getAttribute('data-lang') === state.lang ? 'add' : 'remove']('on');
+    });
+    if (state.all.length) filter();
+  }
+
+  function setLang(lang, remember) {
+    state.lang = lang === 'ja' ? 'ja' : 'en';
+    if (remember) {
+      try { localStorage.setItem('kbl-lang', state.lang); } catch (e) {}
+    }
+    applyText();
+  }
+
+  document.querySelectorAll('.lang button').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang'), true); });
+  });
+
+  input.addEventListener('input', filter);
+  clearBtn.addEventListener('click', function () { input.value = ''; filter(); input.focus(); });
+
+  // language: ?lang=ja > saved > browser ja
+  var qs = new URLSearchParams(location.search).get('lang');
+  var saved = null;
+  try { saved = localStorage.getItem('kbl-lang'); } catch (e) {}
+  var browserJa = (navigator.language || '').toLowerCase().indexOf('ja') === 0;
+  setLang(qs ? qs : (saved || (browserJa ? 'ja' : 'en')), false);
+
+  fetch('products.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (data) {
+      state.data = data;
+      state.all = (data.products || []).slice()
+        .sort(function (a, b) { return (parseInt(b.no, 10) || 0) - (parseInt(a.no, 10) || 0); });
+      filter();
+    })
+    .catch(function (err) {
+      countEl.textContent = '—';
+      emptyEl.classList.add('on');
+      console.error(err);
+    });
+})();
+</script>
+</body>
+</html>

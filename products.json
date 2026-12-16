@@ -1,0 +1,29 @@
+{
+  "channel": {
+    "name": "The K-Beauty Insider",
+    "kicker": "Curated links",
+    "instagram_us": "https://www.instagram.com/thekbeautyinsider",
+    "instagram_jp": "https://www.instagram.com/thekbeautyinsider_jp",
+    "programs": ["Olive Young Shopping Curator", "MUSINSA Curator"]
+  },
+  "updated": "2026-12-17",
+  "products": [
+    {
+      "no": "01",
+      "brand": "Round Lab",
+      "name_en": "Birch Juice Moisturizing Sunscreen 50mL 1+1 (Awards Limited Set)",
+      "name_ja": "シラカバ水分サンスクリーン 50mL 1+1（アワード限定セット）",
+      "short_en": "SPF50+ PA++++ birch-sap sunscreen. The awards 1+1 set is 2×50mL plus a 30mL tone-up sun serum (130mL), about ₩188 per mL.",
+      "short_ja": "SPF50+ PA++++ のシラカバ水分日焼け止め。アワード1+1セットは50mL×2＋トーンアップ美容液30mL（計130mL）で1mLあたり約188ウォン。",
+      "price": 24500,
+      "priceLabel": "₩24,500",
+      "priceNote": "≈ $18 · ¥2,980",
+      "platform": "Olive Young",
+      "badges": ["1+1 SET", "SPF50+ PA++++", "OY #43"],
+      "image": "assets/p01.jpg",
+      "link": "https://oy.run/tHmzaaJzuIUKrZ",
+      "checked": "2026-12-16",
+      "tags": ["sunscreen", "sun care", "spf", "round lab", "roundlab", "birch juice", "자작나무", "선크림", "라운드랩", "日焼け止め", "サンスクリーン", "ラウンドラボ", "olive young", "1+1", "awards"]
+    }
+  ]
+}
