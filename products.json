@@ -10,6 +10,23 @@
   "products": [
     {
       "no": "01",
+      "brand": "Torriden",
+      "name_en": "SOLID IN Lip Essence 11mL (2026 Awards Set, + Colour Lip 3mL)",
+      "name_ja": "ソリッドイン リップエッセンス 11mL（2026アワードセット＋カラーリップ3mL）",
+      "short_en": "Five-ceramide lip essence over a petrolatum base. Olive Young prints lip-care No.1 and a 2026 awards badge; 4.8 from 37,513 reviews. The set adds a 3mL colour lip.",
+      "short_ja": "セラミド5種＋ワセリン基剤のリップエッセンス。オリーブヤングで「リップケア1位」「2026アワード1位」表示、クチコミ4.8・37,513件。セットはカラーリップ3mL付き。",
+      "price": 8000,
+      "priceLabel": "₩8,000",
+      "priceNote": "≈ $5.9 · ¥960",
+      "platform": "Olive Young",
+      "badges": ["AWARDS #1", "LIP CARE No.1", "5 CERAMIDES"],
+      "image": "assets/p02.jpg",
+      "link": "https://oy.run/yHTu4KYetCQLXQ",
+      "checked": "2026-12-17",
+      "tags": ["lip", "lip care", "lip essence", "lip balm", "ceramide", "ceramides", "torriden", "solid in", "트리든", "토리든", "립에센스", "립케어", "リップケア", "リップエッセンス", "セラミド", "トリデン", "olive young", "awards"]
+    },
+    {
+      "no": "02",
       "brand": "Round Lab",
       "name_en": "Birch Juice Moisturizing Sunscreen 50mL 1+1 (Awards Limited Set)",
       "name_ja": "シラカバ水分サンスクリーン 50mL 1+1（アワード限定セット）",
