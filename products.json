@@ -4,12 +4,56 @@
     "kicker": "Curated links",
     "instagram_us": "https://www.instagram.com/thekbeautyinsider",
     "instagram_jp": "https://www.instagram.com/thekbeautyinsider_jp",
-    "programs": ["Olive Young Shopping Curator", "MUSINSA Curator"]
+    "programs": [
+      "Olive Young Shopping Curator",
+      "MUSINSA Curator"
+    ]
   },
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "products": [
     {
       "no": "01",
+      "brand": "d'Alba Piedmont",
+      "name_en": "First Spray Serum 2X Peptide 100mL (Olive Young 2026 Awards Set, +100mL + Cream 10g)",
+      "name_ja": "ファーストスプレーセラム 2X ペプチド 100mL（オリーブヤング2026アワーズ限定セット＋100mL＋クリーム10g）",
+      "short_en": "A three-in-one toner, essence and serum mist: 70% collagen water, peptide exosomes and 15 oils. Olive Young prints '2026 Awards / No.1 mist' on the listing; 4.9 from 6,716 reviews. The set is two 100mL bottles plus a 10g cream.",
+      "short_ja": "化粧水・美容液・セラムが1本のミスト。コラーゲン水70%・ペプチドエクソソーム・15種のオイル配合。オリーブヤングで「2026アワーズ1位ミスト」表示、クチコミ4.9・6,716件。セットは100mL×2本＋クリーム10g。",
+      "price": 33500,
+      "priceLabel": "₩33,500",
+      "priceNote": "≈ $25 · ¥4,030",
+      "platform": "Olive Young",
+      "badges": [
+        "AWARDS #1",
+        "1st MIST",
+        "200mL SET"
+      ],
+      "image": "assets/p03.jpg",
+      "link": "https://oy.run/g4eBnND39G0j9F",
+      "checked": "2026-12-18",
+      "tags": [
+        "mist",
+        "face mist",
+        "spray serum",
+        "setting spray",
+        "peptide",
+        "peptides",
+        "collagen",
+        "white truffle",
+        "d'alba",
+        "dalba",
+        "달바",
+        "달바 퍼스트 스프레이 세럼",
+        "미스트",
+        "퍼스트 스프레이 세럼",
+        "ミスト",
+        "ファーストスプレーセラム",
+        "ダルバ",
+        "olive young",
+        "awards"
+      ]
+    },
+    {
+      "no": "02",
       "brand": "Torriden",
       "name_en": "SOLID IN Lip Essence 11mL (2026 Awards Set, + Colour Lip 3mL)",
       "name_ja": "ソリッドイン リップエッセンス 11mL（2026アワードセット＋カラーリップ3mL）",
@@ -19,14 +63,37 @@
       "priceLabel": "₩8,000",
       "priceNote": "≈ $5.9 · ¥960",
       "platform": "Olive Young",
-      "badges": ["AWARDS #1", "LIP CARE No.1", "5 CERAMIDES"],
+      "badges": [
+        "AWARDS #1",
+        "LIP CARE No.1",
+        "5 CERAMIDES"
+      ],
       "image": "assets/p02.jpg",
       "link": "https://oy.run/yHTu4KYetCQLXQ",
       "checked": "2026-12-17",
-      "tags": ["lip", "lip care", "lip essence", "lip balm", "ceramide", "ceramides", "torriden", "solid in", "트리든", "토리든", "립에센스", "립케어", "リップケア", "リップエッセンス", "セラミド", "トリデン", "olive young", "awards"]
+      "tags": [
+        "lip",
+        "lip care",
+        "lip essence",
+        "lip balm",
+        "ceramide",
+        "ceramides",
+        "torriden",
+        "solid in",
+        "트리든",
+        "토리든",
+        "립에센스",
+        "립케어",
+        "リップケア",
+        "リップエッセンス",
+        "セラミド",
+        "トリデン",
+        "olive young",
+        "awards"
+      ]
     },
     {
-      "no": "02",
+      "no": "03",
       "brand": "Round Lab",
       "name_en": "Birch Juice Moisturizing Sunscreen 50mL 1+1 (Awards Limited Set)",
       "name_ja": "シラカバ水分サンスクリーン 50mL 1+1（アワード限定セット）",
@@ -36,11 +103,31 @@
       "priceLabel": "₩24,500",
       "priceNote": "≈ $18 · ¥2,980",
       "platform": "Olive Young",
-      "badges": ["1+1 SET", "SPF50+ PA++++", "OY #43"],
+      "badges": [
+        "1+1 SET",
+        "SPF50+ PA++++",
+        "OY #43"
+      ],
       "image": "assets/p01.jpg",
       "link": "https://oy.run/tHmzaaJzuIUKrZ",
       "checked": "2026-12-16",
-      "tags": ["sunscreen", "sun care", "spf", "round lab", "roundlab", "birch juice", "자작나무", "선크림", "라운드랩", "日焼け止め", "サンスクリーン", "ラウンドラボ", "olive young", "1+1", "awards"]
+      "tags": [
+        "sunscreen",
+        "sun care",
+        "spf",
+        "round lab",
+        "roundlab",
+        "birch juice",
+        "자작나무",
+        "선크림",
+        "라운드랩",
+        "日焼け止め",
+        "サンスクリーン",
+        "ラウンドラボ",
+        "olive young",
+        "1+1",
+        "awards"
+      ]
     }
   ]
 }
