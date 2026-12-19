@@ -9,10 +9,57 @@
       "MUSINSA Curator"
     ]
   },
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "products": [
     {
       "no": "01",
+      "brand": "Centellian24",
+      "name_en": "Madeca Cream Time Reverse 50mL (Olive Young Set, +15mL×2 + 3 Derma Masks)",
+      "name_ja": "マデカクリーム タイムリバース 50mL（オリーブヤング限定セット＋15mL×2＋ダーママスク3枚）",
+      "short_en": "Dongkook Pharmaceutical's centella cream, season 7: TECA, retinol, ceramide NP and niacinamide. 100M+ units sold since launch; 4.9 from 9,666 reviews on Olive Young; No.3 on its live chart. Set = 50mL + two 15mL minis + 3 lifting masks.",
+      "short_ja": "東国製薬のツボクサクリーム第7世代。TECA・レチノール・セラミドNP・ナイアシンアミド配合。累計1億本突破、オリーブヤング評価4.9・クチコミ9,666件・リアルタイム3位。セットは50mL＋15mL×2＋マスク3枚。",
+      "price": 20900,
+      "priceLabel": "₩20,900",
+      "priceNote": "≈ $15.6 · ¥2,510",
+      "platform": "Olive Young",
+      "badges": [
+        "2026 AWARDS",
+        "OY #3",
+        "80mL SET"
+      ],
+      "image": "assets/p04.jpg",
+      "link": "https://oy.run/YaXlatIU2aLNm9",
+      "checked": "2026-12-19",
+      "tags": [
+        "centellian24",
+        "centellian 24",
+        "centellian",
+        "madeca cream",
+        "madeca",
+        "time reverse",
+        "centella",
+        "cica",
+        "teca",
+        "retinol",
+        "niacinamide",
+        "ceramide",
+        "collagen",
+        "dongkook",
+        "센텔리안24",
+        "마데카 크림",
+        "마데카",
+        "타임 리버스",
+        "동국제약",
+        "マデカクリーム",
+        "タイムリバース",
+        "センテリアン24",
+        "ツボクサ",
+        "olive young",
+        "awards"
+      ]
+    },
+    {
+      "no": "02",
       "brand": "d'Alba Piedmont",
       "name_en": "First Spray Serum 2X Peptide 100mL (Olive Young 2026 Awards Set, +100mL + Cream 10g)",
       "name_ja": "ファーストスプレーセラム 2X ペプチド 100mL（オリーブヤング2026アワーズ限定セット＋100mL＋クリーム10g）",
@@ -53,7 +100,7 @@
       ]
     },
     {
-      "no": "02",
+      "no": "03",
       "brand": "Torriden",
       "name_en": "SOLID IN Lip Essence 11mL (2026 Awards Set, + Colour Lip 3mL)",
       "name_ja": "ソリッドイン リップエッセンス 11mL（2026アワードセット＋カラーリップ3mL）",
@@ -93,7 +140,7 @@
       ]
     },
     {
-      "no": "03",
+      "no": "04",
       "brand": "Round Lab",
       "name_en": "Birch Juice Moisturizing Sunscreen 50mL 1+1 (Awards Limited Set)",
       "name_ja": "シラカバ水分サンスクリーン 50mL 1+1（アワード限定セット）",
