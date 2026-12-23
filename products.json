@@ -9,10 +9,57 @@
       "MUSINSA Curator"
     ]
   },
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "products": [
     {
       "no": "01",
+      "brand": "DERMA FACTORY",
+      "name_en": "Tranexamic Acid 6% Cream 30mL",
+      "name_ja": "トラネキサム酸6%クリーム 30mL",
+      "short_en": "A 30mL cream from DERMA FACTORY: sea-buckthorn water first, tranexamic acid 6% (a conditioning ingredient) second, niacinamide 2% eighth — 28 ingredients in all. Rated 4.7 from 3,107 reviews on Olive Young; No.7 in beauty on Qoo10 Japan. Listed as sold out on Olive Young Korea on 12/23.",
+      "short_ja": "シーバックソーン水をベースに、トラネキサム酸6%（整肌成分）・ナイアシンアミド2%を配合した30mLクリーム。全28成分。オリーブヤング評価4.7・クチコミ3,107件、Qoo10ビューティ7位（12/23）。韓国オリーブヤングでは12/23時点で品切れ表示。",
+      "price": 7600,
+      "priceLabel": "₩7,600",
+      "priceNote": "≈ $5.6 · ¥910 · Sold out at OY KR (12/23)",
+      "platform": "Olive Young",
+      "badges": [
+        "TXA 6%",
+        "NIACINAMIDE 2%",
+        "Qoo10 #7"
+      ],
+      "image": "assets/p05.jpg",
+      "link": "https://oy.run/8LsCn7DBjrtlka",
+      "checked": "2026-12-23",
+      "tags": [
+        "derma factory",
+        "dermafactory",
+        "tranexamic acid",
+        "tranexamic",
+        "txa",
+        "txa 6%",
+        "niacinamide",
+        "sea buckthorn",
+        "whitening",
+        "cream",
+        "face cream",
+        "30ml",
+        "더마팩토리",
+        "트라넥사믹산",
+        "트라넥삼산",
+        "나이아신아마이드",
+        "크림",
+        "비타민나무",
+        "ダーマファクトリー",
+        "トラネキサム酸",
+        "ナイアシンアミド",
+        "クリーム",
+        "シーバックソーン",
+        "olive young",
+        "qoo10"
+      ]
+    },
+    {
+      "no": "02",
       "brand": "Centellian24",
       "name_en": "Madeca Cream Time Reverse 50mL (Olive Young Set, +15mL×2 + 3 Derma Masks)",
       "name_ja": "マデカクリーム タイムリバース 50mL（オリーブヤング限定セット＋15mL×2＋ダーママスク3枚）",
@@ -59,7 +106,7 @@
       ]
     },
     {
-      "no": "02",
+      "no": "03",
       "brand": "d'Alba Piedmont",
       "name_en": "First Spray Serum 2X Peptide 100mL (Olive Young 2026 Awards Set, +100mL + Cream 10g)",
       "name_ja": "ファーストスプレーセラム 2X ペプチド 100mL（オリーブヤング2026アワーズ限定セット＋100mL＋クリーム10g）",
@@ -100,7 +147,7 @@
       ]
     },
     {
-      "no": "03",
+      "no": "04",
       "brand": "Torriden",
       "name_en": "SOLID IN Lip Essence 11mL (2026 Awards Set, + Colour Lip 3mL)",
       "name_ja": "ソリッドイン リップエッセンス 11mL（2026アワードセット＋カラーリップ3mL）",
@@ -140,7 +187,7 @@
       ]
     },
     {
-      "no": "04",
+      "no": "05",
       "brand": "Round Lab",
       "name_en": "Birch Juice Moisturizing Sunscreen 50mL 1+1 (Awards Limited Set)",
       "name_ja": "シラカバ水分サンスクリーン 50mL 1+1（アワード限定セット）",
